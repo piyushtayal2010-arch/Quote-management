@@ -1,0 +1,18 @@
+{
+  "name": "quote-maker",
+  "version": "0.1.0",
+  "description": "Simple quote maker: create quote, generate PDF, upload to Google Drive",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "tunnel:ngrok": "npx ngrok http 3000",
+    "tunnel:lt": "npx localtunnel --port 3000"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "git": "^0.1.5",
+    "googleapis": "^131.0.0",
+    "puppeteer": "^21.3.8"
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quote Maker</title>
+  <style>
+    body{font-family: Arial, Helvetica, sans-serif; margin:24px}
+    table{width:100%; border-collapse:collapse}
+    th, td{padding:8px; border:1px solid #ddd}
+    input[type="text"], input[type="number"]{width:100%}
+    .right{text-align:right}
+    .controls{margin-top:12px}
+  </style>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <h1>Quote Maker</h1>
+
+  <label>Client: <input id="client" type="text"></label>
+  <label style="margin-left:12px">Date: <input id="date" type="date"></label>
+
+  <table id="items" style="margin-top:12px">
+    <thead>
+      <tr><th>Description</th><th style="width:80px">Qty</th><th style="width:120px">Unit</th><th style="width:120px">Line</th><th style="width:80px"> </th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="controls">
+    <button id="add">Add item</button>
+    <label style="margin-left:12px">Tax %: <input id="tax" type="number" value="0" style="width:80px"></label>
+  </div>
+
+  <div style="margin-top:16px">
+    <strong>Subtotal:</strong> <span id="subtotal">0.00</span>
+    <strong style="margin-left:12px">Tax:</strong> <span id="taxAmt">0.00</span>
+    <strong style="margin-left:12px">Total:</strong> <span id="total">0.00</span>
+  </div>
+
+  <div style="margin-top:16px">
+    <button id="generate">Generate PDF and upload</button>
+    <a id="authLink" href="/auth" style="margin-left:12px">Authorize Google Drive</a>
+  </div>
+
+  <div id="result" style="margin-top:12px"></div>
+</body>
+</html>

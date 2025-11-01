@@ -1,0 +1,4 @@
+That is good ,
+on clicking Authorize Google Drive , i am, geeting this Missing credentials.json. See README.
+
+what i need to do
